@@ -1,0 +1,712 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hot Promos — Achadinhos e Ofertas do Mercado Livre com até 70% OFF</title>
+<meta name="description" content="Hot Promos garimpa os melhores achadinhos do Mercado Livre todos os dias: eletrônicos, casa, beleza, moda e mais, com até 70% de desconto e boa avaliação garantida.">
+<meta name="keywords" content="achadinhos, achadinhos mercado livre, ofertas mercado livre, promoções, desconto, hot promos, cupons, garimpo de ofertas">
+<meta name="author" content="Hot Promos">
+<meta name="robots" content="index, follow">
+<link rel="canonical" href="https://hotpromos.com.br/">
+
+<!-- Open Graph / WhatsApp / Facebook -->
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Hot Promos">
+<meta property="og:title" content="Hot Promos — Achadinhos e Ofertas do Mercado Livre">
+<meta property="og:description" content="Os melhores achadinhos do Mercado Livre, garimpados todo dia com até 70% de desconto.">
+<meta property="og:url" content="https://hotpromos.com.br/">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:image" content="https://hotpromos.com.br/og-image.png">
+
+<!-- Twitter / X Card -->
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Hot Promos — Achadinhos do Mercado Livre">
+<meta name="twitter:description" content="Garimpamos os melhores achadinhos do Mercado Livre todo dia, com até 70% OFF.">
+<meta name="twitter:image" content="https://hotpromos.com.br/og-image.png">
+
+<!-- Favicon (emoji de fogo, sem precisar de arquivo externo) -->
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🔥</text></svg>">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700;800;900&family=Manrope:wght@400;500;600;700;800&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --ink:#17120F;
+    --surface:#241C17;
+    --surface-2:#2E241D;
+    --cream:#FBF0E4;
+    --cream-dim:#D9C9B8;
+    --ember:#FF5722;
+    --ember-2:#D62828;
+    --gold:#FFB020;
+    --line: rgba(251,240,228,0.10);
+    --radius-tag: 22px 6px 22px 6px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:
+      radial-gradient(ellipse 900px 500px at 15% -10%, rgba(255,87,34,0.16), transparent 60%),
+      radial-gradient(ellipse 700px 500px at 110% 10%, rgba(255,176,32,0.10), transparent 60%),
+      var(--ink);
+    color:var(--cream);
+    font-family:'Manrope', sans-serif;
+    -webkit-font-smoothing:antialiased;
+    overflow-x:hidden;
+  }
+  ::selection{background:var(--ember);color:var(--cream);}
+  a{color:inherit;text-decoration:none;}
+  img{display:block;max-width:100%;}
+  :focus-visible{outline:2px solid var(--gold); outline-offset:3px;}
+
+  .eyebrow{
+    font-family:'Space Mono', monospace;
+    font-size:12px;
+    letter-spacing:0.14em;
+    text-transform:uppercase;
+    color:var(--gold);
+  }
+
+  /* ---------- TICKER ---------- */
+  .ticker-wrap{
+    background: repeating-linear-gradient(135deg, var(--ember-2) 0 14px, #B21F1F 14px 28px);
+    color:#fff2e8;
+    overflow:hidden;
+    white-space:nowrap;
+    padding:7px 0;
+    border-bottom:1px solid rgba(0,0,0,0.25);
+  }
+  .ticker-track{
+    display:inline-flex;
+    gap:2.5rem;
+    animation: ticker 26s linear infinite;
+    font-family:'Space Mono', monospace;
+    font-size:12.5px;
+    font-weight:700;
+    letter-spacing:0.03em;
+  }
+  .ticker-track span{white-space:nowrap;}
+  @keyframes ticker{
+    from{transform:translateX(0);}
+    to{transform:translateX(-50%);}
+  }
+
+  /* ---------- HEADER ---------- */
+  header{
+    position:sticky; top:0; z-index:50;
+    display:flex; align-items:center; justify-content:space-between;
+    gap:1.5rem;
+    padding:1.1rem 5%;
+    background:rgba(23,18,15,0.85);
+    backdrop-filter:blur(10px);
+    border-bottom:1px solid var(--line);
+  }
+  .logo{
+    font-family:'Unbounded', sans-serif;
+    font-weight:800;
+    font-size:1.35rem;
+    display:flex; align-items:center; gap:0.5rem;
+    white-space:nowrap;
+  }
+  .logo .flame{
+    filter: drop-shadow(0 0 8px rgba(255,87,34,0.7));
+    animation: flicker 2.4s ease-in-out infinite;
+  }
+  @keyframes flicker{
+    0%,100%{transform:scale(1) rotate(0deg);}
+    50%{transform:scale(1.12) rotate(-4deg);}
+  }
+  .search-box{
+    flex:1; max-width:420px;
+    display:flex; align-items:center;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius:999px;
+    padding:0.55rem 1rem;
+    gap:0.6rem;
+  }
+  .search-box input{
+    background:none; border:none; outline:none;
+    color:var(--cream); font-family:'Manrope'; font-size:0.9rem; width:100%;
+  }
+  .search-box input::placeholder{color:var(--cream-dim);}
+  .header-actions{display:flex; align-items:center; gap:1rem; font-size:0.85rem; color:var(--cream-dim);}
+  .fav-count{display:flex; align-items:center; gap:0.35rem;}
+
+  @media(max-width:820px){
+    .search-box{display:none;}
+  }
+
+  /* ---------- HERO ---------- */
+  .hero{
+    position:relative;
+    padding:5.5rem 5% 4.5rem;
+    display:grid;
+    grid-template-columns:1.15fr 0.85fr;
+    gap:3rem;
+    align-items:center;
+    overflow:hidden;
+  }
+  .hero::before{
+    content:"";
+    position:absolute; inset:0;
+    background-image:
+      radial-gradient(circle, rgba(255,176,32,0.9) 1.5px, transparent 1.5px);
+    background-size: 34px 34px;
+    opacity:0.06;
+    pointer-events:none;
+  }
+  .ember-particle{
+    position:absolute; border-radius:50%;
+    background:radial-gradient(circle, var(--gold), var(--ember) 70%);
+    opacity:0.55;
+    filter:blur(0.5px);
+    animation: rise linear infinite;
+    pointer-events:none;
+  }
+  @keyframes rise{
+    from{ transform:translateY(0) translateX(0); opacity:0.6;}
+    to{ transform:translateY(-620px) translateX(30px); opacity:0;}
+  }
+  .hero h1{
+    font-family:'Unbounded', sans-serif;
+    font-weight:800;
+    font-size:clamp(2.3rem, 4.6vw, 3.9rem);
+    line-height:1.04;
+    letter-spacing:-0.01em;
+  }
+  .hero h1 em{
+    font-style:normal;
+    background:linear-gradient(100deg, var(--gold), var(--ember) 70%);
+    -webkit-background-clip:text; background-clip:text; color:transparent;
+  }
+  .hero p.lead{
+    margin-top:1.2rem;
+    max-width:46ch;
+    color:var(--cream-dim);
+    font-size:1.05rem;
+    line-height:1.6;
+  }
+  .hero-ctas{margin-top:2rem; display:flex; gap:1rem; flex-wrap:wrap;}
+  .btn{
+    font-family:'Manrope'; font-weight:700; font-size:0.92rem;
+    padding:0.95rem 1.7rem;
+    border-radius: var(--radius-tag);
+    border:none; cursor:pointer;
+    display:inline-flex; align-items:center; gap:0.5rem;
+    transition:transform 0.18s ease, box-shadow 0.18s ease;
+  }
+  .btn-primary{
+    background:linear-gradient(100deg, var(--ember), var(--ember-2));
+    color:#fff; box-shadow:0 10px 26px -10px rgba(255,87,34,0.65);
+  }
+  .btn-primary:hover{transform:translateY(-2px); box-shadow:0 14px 30px -10px rgba(255,87,34,0.8);}
+  .btn-ghost{
+    background:transparent; color:var(--cream);
+    border:1px solid var(--line);
+  }
+  .btn-ghost:hover{border-color:var(--gold); color:var(--gold);}
+
+  .flash-card{
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius: var(--radius-tag);
+    padding:1.6rem;
+    position:relative;
+  }
+  .flash-card::before{
+    content:""; position:absolute; top:14px; left:14px;
+    width:14px; height:14px; border-radius:50%;
+    background:var(--ink); border:1px solid var(--line);
+  }
+  .flash-card .eyebrow{margin-bottom:0.4rem;}
+  .flash-card h3{font-family:'Unbounded'; font-size:1.15rem; margin-bottom:1rem;}
+  .timer{
+    display:flex; gap:0.6rem;
+  }
+  .timer .t{
+    background:var(--ink); border:1px solid var(--line);
+    border-radius:10px; padding:0.7rem 0.5rem; text-align:center; flex:1;
+  }
+  .timer .t .num{
+    font-family:'Space Mono', monospace; font-size:1.5rem; font-weight:700; color:var(--gold);
+  }
+  .timer .t .lbl{font-size:0.65rem; color:var(--cream-dim); text-transform:uppercase; letter-spacing:0.08em;}
+  .flash-note{margin-top:1rem; font-size:0.82rem; color:var(--cream-dim);}
+
+  @media(max-width:900px){
+    .hero{grid-template-columns:1fr; padding-top:3.5rem;}
+  }
+
+  /* ---------- CATEGORY PILLS ---------- */
+  .cat-bar{
+    position:sticky; top:66px; z-index:40;
+    display:flex; gap:0.6rem; overflow-x:auto;
+    padding:1rem 5%;
+    background:linear-gradient(var(--ink), rgba(23,18,15,0.94));
+    border-bottom:1px solid var(--line);
+    scrollbar-width:none;
+  }
+  .cat-bar::-webkit-scrollbar{display:none;}
+  .pill{
+    font-family:'Manrope'; font-weight:600; font-size:0.85rem;
+    white-space:nowrap;
+    padding:0.55rem 1.1rem;
+    border-radius:999px;
+    border:1px solid var(--line);
+    background:var(--surface);
+    color:var(--cream-dim);
+    cursor:pointer;
+    transition:all 0.18s ease;
+  }
+  .pill:hover{color:var(--cream); border-color:var(--gold);}
+  .pill.active{
+    background:linear-gradient(100deg, var(--ember), var(--ember-2));
+    border-color:transparent; color:#fff;
+  }
+
+  /* ---------- SECTION HEADS ---------- */
+  .section-head{
+    padding:3rem 5% 0.5rem;
+    display:flex; align-items:end; justify-content:space-between; gap:1rem; flex-wrap:wrap;
+  }
+  .section-head h2{
+    font-family:'Unbounded'; font-weight:700; font-size:1.7rem;
+  }
+  .section-head p{color:var(--cream-dim); font-size:0.9rem; max-width:50ch;}
+
+  /* ---------- GRID ---------- */
+  .grid{
+    padding:1.5rem 5% 4rem;
+    display:grid;
+    grid-template-columns:repeat(auto-fill, minmax(250px, 1fr));
+    gap:1.4rem;
+  }
+  .empty-state{
+    grid-column:1/-1;
+    text-align:center;
+    padding:3rem 1rem;
+    color:var(--cream-dim);
+    font-family:'Space Mono', monospace;
+    font-size:0.9rem;
+  }
+
+  .card{
+    position:relative;
+    background:var(--surface);
+    border:1px solid var(--line);
+    border-radius: var(--radius-tag);
+    padding:1.2rem 1.2rem 1.3rem;
+    opacity:0; transform:translateY(18px);
+    transition: transform 0.5s ease, opacity 0.5s ease, border-color 0.2s ease;
+  }
+  .card.in-view{opacity:1; transform:translateY(0);}
+  .card:hover{border-color:rgba(255,176,32,0.4);}
+  .card::before{
+    content:""; position:absolute; top:16px; left:16px;
+    width:13px; height:13px; border-radius:50%;
+    background:var(--ink); border:1px solid var(--line);
+  }
+  .card::after{
+    content:""; position:absolute; top:22.5px; left:29px;
+    width:26px; height:1px; background:var(--line);
+  }
+
+  .card-top{display:flex; justify-content:space-between; align-items:flex-start; margin-bottom:0.9rem; padding-left:1.9rem;}
+  .discount-badge{
+    font-family:'Space Mono', monospace; font-weight:700; font-size:0.75rem;
+    background:var(--gold); color:var(--ink);
+    padding:0.25rem 0.55rem; border-radius:6px;
+  }
+  .fav-btn{
+    background:none; border:none; color:var(--cream-dim); cursor:pointer;
+    font-size:1.1rem; line-height:1; padding:0.2rem;
+  }
+  .fav-btn.active{color:var(--ember);}
+
+  .card-visual{
+    height:120px;
+    border-radius:14px;
+    display:flex; align-items:center; justify-content:center;
+    font-size:2.6rem;
+    margin-bottom:1rem;
+    background:
+      radial-gradient(circle at 30% 20%, rgba(255,255,255,0.06), transparent 60%),
+      var(--surface-2);
+    border:1px solid var(--line);
+  }
+  .card-cat{
+    font-family:'Space Mono', monospace; font-size:0.68rem; letter-spacing:0.06em;
+    text-transform:uppercase; color:var(--gold); margin-bottom:0.3rem;
+  }
+  .card h3{
+    font-family:'Manrope'; font-weight:700; font-size:0.98rem; line-height:1.3;
+    min-height:2.5em;
+  }
+  .rating{
+    display:flex; align-items:center; gap:0.35rem; margin-top:0.5rem;
+    font-size:0.78rem; color:var(--cream-dim);
+  }
+  .rating .stars{color:var(--gold); letter-spacing:1px;}
+
+  .heat-meter{display:flex; align-items:center; gap:0.3rem; margin-top:0.7rem;}
+  .heat-meter .flame-ico{font-size:0.85rem; opacity:0.22; filter:grayscale(1);}
+  .heat-meter .flame-ico.lit{opacity:1; filter:none; animation: flicker 2s ease-in-out infinite;}
+  .heat-label{font-family:'Space Mono', monospace; font-size:0.65rem; color:var(--cream-dim); margin-left:0.3rem;}
+
+  .price-row{
+    margin-top:0.9rem;
+    display:flex; align-items:baseline; gap:0.6rem;
+  }
+  .price-old{
+    font-family:'Space Mono', monospace; font-size:0.8rem;
+    color:var(--cream-dim); text-decoration:line-through;
+  }
+  .price-new{
+    font-family:'Space Mono', monospace; font-weight:700; font-size:1.35rem; color:var(--cream);
+  }
+  .sold-row{font-size:0.72rem; color:var(--cream-dim); margin-top:0.35rem;}
+  .card-cta{
+    margin-top:1rem; width:100%;
+    background:transparent; border:1px solid var(--line);
+    color:var(--cream); font-family:'Manrope'; font-weight:700; font-size:0.85rem;
+    padding:0.65rem; border-radius:10px; cursor:pointer;
+    transition:all 0.18s ease;
+  }
+  .card-cta:hover{background:linear-gradient(100deg, var(--ember), var(--ember-2)); border-color:transparent; color:#fff;}
+
+  /* ---------- NEWSLETTER ---------- */
+  .newsletter{
+    margin:2rem 5% 4rem;
+    background:linear-gradient(120deg, rgba(255,87,34,0.14), rgba(255,176,32,0.08));
+    border:1px solid var(--line);
+    border-radius:28px 8px 28px 8px;
+    padding:3rem 2.5rem;
+    display:grid; grid-template-columns:1.1fr 0.9fr; gap:2rem; align-items:center;
+  }
+  .newsletter h2{font-family:'Unbounded'; font-size:1.6rem; margin-bottom:0.6rem;}
+  .newsletter p{color:var(--cream-dim); max-width:44ch;}
+  .newsletter-form{display:flex; gap:0.7rem; flex-wrap:wrap;}
+  .newsletter-form input{
+    flex:1; min-width:200px;
+    background:var(--ink); border:1px solid var(--line); border-radius:999px;
+    padding:0.85rem 1.2rem; color:var(--cream); font-family:'Manrope'; outline:none;
+  }
+  .newsletter-msg{margin-top:0.8rem; font-size:0.85rem; color:var(--gold); font-family:'Space Mono', monospace; min-height:1.2em;}
+  @media(max-width:800px){.newsletter{grid-template-columns:1fr;}}
+
+  /* ---------- FOOTER ---------- */
+  footer{
+    padding:3rem 5% 2.5rem;
+    border-top:1px solid var(--line);
+    display:grid; grid-template-columns:1.3fr 1fr 1fr; gap:2rem;
+  }
+  footer .logo{margin-bottom:0.8rem;}
+  footer p{color:var(--cream-dim); font-size:0.85rem; line-height:1.6; max-width:38ch;}
+  footer h4{font-family:'Unbounded'; font-size:0.85rem; margin-bottom:0.9rem; color:var(--gold);}
+  footer ul{list-style:none; display:flex; flex-direction:column; gap:0.55rem;}
+  footer ul a{color:var(--cream-dim); font-size:0.85rem;}
+  footer ul a:hover{color:var(--cream);}
+  .disclaimer{
+    grid-column:1/-1; margin-top:1.5rem; padding-top:1.5rem; border-top:1px solid var(--line);
+    font-size:0.72rem; color:var(--cream-dim); line-height:1.6;
+  }
+  @media(max-width:700px){footer{grid-template-columns:1fr;}}
+
+  @media (prefers-reduced-motion: reduce){
+    *{animation:none !important; transition:none !important;}
+  }
+</style>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Hot Promos",
+  "url": "https://hotpromos.com.br/",
+  "description": "Hot Promos garimpa os melhores achadinhos do Mercado Livre todos os dias, com até 70% de desconto."
+}
+</script>
+</head>
+<body>
+
+<div class="ticker-wrap">
+  <div class="ticker-track" id="ticker"></div>
+</div>
+
+<header>
+  <div class="logo"><span class="flame">🔥</span> Hot Promos</div>
+  <div class="search-box">
+    <span aria-hidden="true">🔎</span>
+    <input type="text" id="searchInput" placeholder="Buscar achadinho (ex: fone, air fryer...)">
+  </div>
+  <div class="header-actions">
+    <span class="fav-count">❤️ <span id="favCount">0</span> favoritos</span>
+  </div>
+</header>
+
+<section class="hero" id="heroSection">
+  <div>
+    <p class="eyebrow">Garimpo digital • Atualizado agora</p>
+    <h1>Achamos os <em>achadinhos</em><br>que valem o clique.</h1>
+    <p class="lead">Vasculhamos o Mercado Livre todo dia atrás de ofertas de verdade: bom preço, boa avaliação e frete que não pesa. Você só escolhe o que leva pro carrinho.</p>
+    <div class="hero-ctas">
+      <button class="btn btn-primary" onclick="document.getElementById('gridSection').scrollIntoView({behavior:'smooth'})">Ver achadinhos de hoje →</button>
+      <a class="btn btn-ghost" href="#newsletter">Receber no WhatsApp</a>
+    </div>
+  </div>
+
+  <div class="flash-card">
+    <p class="eyebrow">⚡ Queima relâmpago</p>
+    <h3>Essas ofertas somem em:</h3>
+    <div class="timer">
+      <div class="t"><div class="num" id="th">00</div><div class="lbl">horas</div></div>
+      <div class="t"><div class="num" id="tm">00</div><div class="lbl">min</div></div>
+      <div class="t"><div class="num" id="ts">00</div><div class="lbl">seg</div></div>
+    </div>
+    <p class="flash-note">Quando zerar, um novo lote de achadinhos entra no garimpo.</p>
+  </div>
+</section>
+
+<nav class="cat-bar" id="catBar"></nav>
+
+<div class="section-head" id="gridSection">
+  <div>
+    <h2>Achadinhos em alta</h2>
+    <p>Ordenados por quanto estão “pegando fogo”: quanto mais chamas, maior o desconto sobre o preço original.</p>
+  </div>
+</div>
+
+<div class="grid" id="grid"></div>
+
+<div class="newsletter" id="newsletter">
+  <div>
+    <h2>Não perca o próximo achadinho</h2>
+    <p>Mande seu e-mail e a gente avisa assim que um desconto bom o suficiente aparecer. Sem spam, só fogo de verdade.</p>
+  </div>
+  <div>
+    <form class="newsletter-form" id="newsForm">
+      <input type="email" id="newsEmail" placeholder="seu@email.com" required>
+      <button class="btn btn-primary" type="submit">Quero receber</button>
+    </form>
+    <p class="newsletter-msg" id="newsMsg"></p>
+  </div>
+</div>
+
+<footer>
+  <div>
+    <div class="logo"><span class="flame">🔥</span> Hot Promos</div>
+    <p>Curadoria de ofertas do Mercado Livre feita com carinho (e um pouco de obsessão por bom preço). Um projeto pessoal, exclusivo, feito sob medida.</p>
+  </div>
+  <div>
+    <h4>Navegue</h4>
+    <ul>
+      <li><a href="#gridSection">Achadinhos</a></li>
+      <li><a href="#newsletter">WhatsApp</a></li>
+      <li><a href="#heroSection">Topo</a></li>
+    </ul>
+  </div>
+  <div>
+    <h4>Categorias</h4>
+    <ul>
+      <li><a href="#" data-cat-link="eletronicos">Eletrônicos</a></li>
+      <li><a href="#" data-cat-link="casa">Casa &amp; Cozinha</a></li>
+      <li><a href="#" data-cat-link="beleza">Beleza</a></li>
+    </ul>
+  </div>
+  <p class="disclaimer">Hot Promos é um projeto de curadoria independente e não possui vínculo oficial com o Mercado Livre. Preços, descontos e quantidades vendidas exibidos aqui são ilustrativos, pensados para apresentar o layout do site — ao publicar de verdade, conecte esta página a uma fonte de dados real (feed de ofertas ou API de afiliados) para exibir preços atualizados.</p>
+</footer>
+
+<script>
+// ---------------- DATA ----------------
+const products = [
+  {id:1, name:'Air Fryer Digital 5L Inox', cat:'casa', catLabel:'Casa & Cozinha', icon:'🍟', old:399.90, now:219.90, sold:341, rating:4.8, flash:true},
+  {id:2, name:'Fone de Ouvido Bluetooth TWS', cat:'eletronicos', catLabel:'Eletrônicos', icon:'🎧', old:149.90, now:59.90, sold:812, rating:4.6, flash:true},
+  {id:3, name:'Kit 5 Organizadores de Gaveta', cat:'casa', catLabel:'Casa & Cozinha', icon:'🗄️', old:89.90, now:39.90, sold:203, rating:4.7},
+  {id:4, name:'Camisa Polo Piquet Masculina', cat:'moda', catLabel:'Moda', icon:'👕', old:79.90, now:44.90, sold:156, rating:4.5},
+  {id:5, name:'Escova Secadora 3 em 1', cat:'beleza', catLabel:'Beleza', icon:'💇', old:129.90, now:69.90, sold:278, rating:4.7, flash:true},
+  {id:6, name:'Mouse Gamer RGB 7200dpi', cat:'games', catLabel:'Games', icon:'🖱️', old:99.90, now:49.90, sold:190, rating:4.6},
+  {id:7, name:'Caixa de Som Bluetooth 20W', cat:'eletronicos', catLabel:'Eletrônicos', icon:'🔊', old:189.90, now:89.90, sold:405, rating:4.8},
+  {id:8, name:'Smartwatch Tela AMOLED', cat:'eletronicos', catLabel:'Eletrônicos', icon:'⌚', old:249.90, now:119.90, sold:522, rating:4.6, flash:true},
+  {id:9, name:'Kit Pincéis de Maquiagem 12pç', cat:'beleza', catLabel:'Beleza', icon:'💄', old:59.90, now:24.90, sold:167, rating:4.7},
+  {id:10, name:'Luminária LED USB Flexível', cat:'casa', catLabel:'Casa & Cozinha', icon:'💡', old:39.90, now:16.90, sold:389, rating:4.5},
+  {id:11, name:'Cama Pet Redonda Confortável', cat:'pet', catLabel:'Pet', icon:'🐶', old:109.90, now:59.90, sold:134, rating:4.9},
+  {id:12, name:'Mochila Maternidade Impermeável', cat:'bebes', catLabel:'Bebês', icon:'🍼', old:159.90, now:79.90, sold:98, rating:4.8},
+];
+
+const categories = [
+  {key:'todos', label:'Todos'},
+  {key:'eletronicos', label:'Eletrônicos'},
+  {key:'casa', label:'Casa & Cozinha'},
+  {key:'moda', label:'Moda'},
+  {key:'beleza', label:'Beleza'},
+  {key:'games', label:'Games'},
+  {key:'pet', label:'Pet'},
+  {key:'bebes', label:'Bebês'},
+];
+
+let activeCat = 'todos';
+let searchTerm = '';
+let favorites = new Set();
+
+// ---------------- HELPERS ----------------
+function discountPct(p){ return Math.round((1 - p.now/p.old) * 100); }
+function heatLevel(pct){
+  if(pct >= 65) return 5;
+  if(pct >= 50) return 4;
+  if(pct >= 35) return 3;
+  if(pct >= 20) return 2;
+  return 1;
+}
+function brl(v){ return v.toLocaleString('pt-BR', {minimumFractionDigits:2, maximumFractionDigits:2}); }
+
+// ---------------- TICKER ----------------
+const tickerMsgs = [
+  '🔥 GARIMPO ATIVO — NOVOS ACHADINHOS TODA HORA',
+  '💸 ECONOMIZE ATÉ 70% NO MERCADO LIVRE',
+  '⚡ QUEIMA RELÂMPAGO EM ANDAMENTO',
+  '✅ SÓ ENTRA OFERTA COM BOA AVALIAÇÃO',
+];
+const tickerEl = document.getElementById('ticker');
+const fullTicker = [...tickerMsgs, ...tickerMsgs].map(m => `<span>${m}</span>`).join('<span>&nbsp;&nbsp;•&nbsp;&nbsp;</span>');
+tickerEl.innerHTML = fullTicker + fullTicker;
+
+// ---------------- CATEGORY PILLS ----------------
+const catBar = document.getElementById('catBar');
+categories.forEach(c => {
+  const btn = document.createElement('button');
+  btn.className = 'pill' + (c.key === activeCat ? ' active' : '');
+  btn.textContent = c.label;
+  btn.dataset.cat = c.key;
+  btn.addEventListener('click', () => {
+    activeCat = c.key;
+    document.querySelectorAll('.pill').forEach(p => p.classList.toggle('active', p.dataset.cat === c.key));
+    render();
+  });
+  catBar.appendChild(btn);
+});
+document.querySelectorAll('[data-cat-link]').forEach(a=>{
+  a.addEventListener('click', e=>{
+    e.preventDefault();
+    const key = a.dataset.catLink;
+    activeCat = key;
+    document.querySelectorAll('.pill').forEach(p => p.classList.toggle('active', p.dataset.cat === key));
+    render();
+    document.getElementById('gridSection').scrollIntoView({behavior:'smooth'});
+  });
+});
+
+// ---------------- SEARCH ----------------
+document.getElementById('searchInput').addEventListener('input', (e) => {
+  searchTerm = e.target.value.trim().toLowerCase();
+  render();
+});
+
+// ---------------- RENDER GRID ----------------
+const grid = document.getElementById('grid');
+
+function render(){
+  const filtered = products.filter(p => {
+    const matchesCat = activeCat === 'todos' || p.cat === activeCat;
+    const matchesSearch = !searchTerm || p.name.toLowerCase().includes(searchTerm);
+    return matchesCat && matchesSearch;
+  });
+
+  grid.innerHTML = '';
+
+  if(filtered.length === 0){
+    grid.innerHTML = '<div class="empty-state">Nenhum achadinho por aqui ainda. Tente outra busca ou categoria.</div>';
+    return;
+  }
+
+  filtered.forEach(p => {
+    const pct = discountPct(p);
+    const heat = heatLevel(pct);
+    const flames = Array.from({length:5}, (_,i) => `<span class="flame-ico ${i < heat ? 'lit' : ''}">🔥</span>`).join('');
+    const isFav = favorites.has(p.id);
+
+    const card = document.createElement('article');
+    card.className = 'card';
+    card.innerHTML = `
+      <div class="card-top">
+        <span class="discount-badge">-${pct}%</span>
+        <button class="fav-btn ${isFav ? 'active' : ''}" aria-label="Favoritar" data-fav="${p.id}">${isFav ? '❤️' : '🤍'}</button>
+      </div>
+      <div class="card-visual">${p.icon}</div>
+      <div class="card-cat">${p.catLabel}</div>
+      <h3>${p.name}</h3>
+      <div class="rating"><span class="stars">★★★★★</span> ${p.rating.toFixed(1)}</div>
+      <div class="heat-meter">${flames}<span class="heat-label">nível de fogo</span></div>
+      <div class="price-row">
+        <span class="price-old">R$ ${brl(p.old)}</span>
+        <span class="price-new">R$ ${brl(p.now)}</span>
+      </div>
+      <div class="sold-row">${p.sold} pessoas garimparam este ${p.flash ? '• ⚡ relâmpago' : ''}</div>
+      <button class="card-cta">Ver no Mercado Livre</button>
+    `;
+    grid.appendChild(card);
+  });
+
+  document.querySelectorAll('[data-fav]').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const id = Number(btn.dataset.fav);
+      if(favorites.has(id)) favorites.delete(id); else favorites.add(id);
+      document.getElementById('favCount').textContent = favorites.size;
+      render();
+    });
+  });
+
+  requestAnimationFrame(() => {
+    document.querySelectorAll('.card').forEach(el => observer.observe(el));
+  });
+}
+
+// ---------------- SCROLL REVEAL ----------------
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => {
+    if(e.isIntersecting){ e.target.classList.add('in-view'); observer.unobserve(e.target); }
+  });
+}, {threshold:0.12});
+
+// ---------------- COUNTDOWN ----------------
+let remaining = 3 * 3600 + 47 * 60 + 12; // 3h47m12s demo start
+function tickCountdown(){
+  if(remaining <= 0){ remaining = 4 * 3600; } // loop into a "new batch"
+  remaining--;
+  const h = Math.floor(remaining/3600);
+  const m = Math.floor((remaining%3600)/60);
+  const s = remaining%60;
+  document.getElementById('th').textContent = String(h).padStart(2,'0');
+  document.getElementById('tm').textContent = String(m).padStart(2,'0');
+  document.getElementById('ts').textContent = String(s).padStart(2,'0');
+}
+tickCountdown();
+setInterval(tickCountdown, 1000);
+
+// ---------------- NEWSLETTER ----------------
+document.getElementById('newsForm').addEventListener('submit', (e) => {
+  e.preventDefault();
+  const email = document.getElementById('newsEmail').value;
+  document.getElementById('newsMsg').textContent = `Prontinho! Assim que um achadinho quente aparecer, avisamos em ${email}.`;
+  document.getElementById('newsForm').reset();
+});
+
+// ---------------- HERO EMBERS ----------------
+const hero = document.getElementById('heroSection');
+for(let i=0;i<16;i++){
+  const p = document.createElement('div');
+  p.className = 'ember-particle';
+  const size = 3 + Math.random()*5;
+  p.style.width = size+'px';
+  p.style.height = size+'px';
+  p.style.left = (Math.random()*100)+'%';
+  p.style.bottom = '-20px';
+  p.style.animationDuration = (6 + Math.random()*6)+'s';
+  p.style.animationDelay = (Math.random()*6)+'s';
+  hero.appendChild(p);
+}
+
+render();
+</script>
+</body>
+</html>
